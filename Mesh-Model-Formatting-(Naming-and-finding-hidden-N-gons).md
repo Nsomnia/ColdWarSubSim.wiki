@@ -1,5 +1,7 @@
 # Blender Formatting
 
+First note, when I make an object (single mesh) in a Blender scene I try to add as many objects associated with it as possible but I make them SEPERATE meshes within the object so that can select a single vert from the seperate mesh and then press ctrl+L for linked to get just that part. This keeps your scene from having 500 seperate meshes, instead you have 50 meshes with 10 objects each. For example my periscope is made up of at least 8 cylinders, 5 cubes and a few other shapes but they are all seperate while still touching eachother and when you exit edit mode back into object mode, those 10+ objects are 1 object in the scene. Just my style/tip for organization. 
+
 ## Polygons
 
 All quads as vertical/horizontal as possible without adding extra polys just to keep the lines perfectly straight or tris since everything will be triangulated in the end anyway. **Please no n-Gons when you make a commit! Make a quick check! (Edit Mode -> Select -> Select Faces By Sides -> [F6] or [T]oolbar :: Greater than 4 will select all n-gons.** IF something is just a placeholder however and has NO chance of being used in the final game, then go to town use ngons go hi-poly who cares.
