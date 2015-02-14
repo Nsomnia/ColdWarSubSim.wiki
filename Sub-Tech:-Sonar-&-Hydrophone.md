@@ -1,3 +1,22 @@
+The speed of sound in salt water can be calculated by this equation thus we can determine sound speed through water based on our depth, the temperature (important for thermalclines) and different salt amounts (not as important).
+
+4388 + (11.25 × temperature (in °F)) + (0.0182 × depth (in feet)) + salinity (in parts-per-thousand ).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 A number of devices were used both to detect submerged submarines, and to allow those same submarines to locate their targets without having to surface or raise the periscope. The earliest of these devices were hydrophones.
 Hydrophones:
 
