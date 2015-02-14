@@ -1,6 +1,11 @@
 # Blender Formatting
 
+**IMPORTANT: EVERY .BLEND MUST HAVE FILE -> EXTERNAL DATA -> AUTOMATICALLY PACK INTO .BLEND CHECKED OFF SO THAT EACH FILE HAS ALL THE TEXTURES, TEXT FILES ETC THAT WAY NO FILES ARE LOST** this makes for larger .blends but much less headaches down the road. 
+
 First note, when I make an object (single mesh) in a Blender scene I try to add as many objects associated with it as possible but I make them SEPERATE meshes within the object so that can select a single vert from the seperate mesh and then press ctrl+L for linked to get just that part. This keeps your scene from having 500 seperate meshes, instead you have 50 meshes with 10 objects each. For example my periscope is made up of at least 8 cylinders, 5 cubes and a few other shapes but they are all seperate while still touching eachother and when you exit edit mode back into object mode, those 10+ objects are 1 object in the scene. Just my style/tip for organization. 
+
+Second note: Any physical door (not a hatch but like a physical door like in a house should have a 1/4" gap at the bottom, a 1/8" gap at the top and a 1/8" gap opposite the hinged end. For ease of animation the origin should be on the hinged end on the edge towards the direction it opens. This way meshes wont clip each-other if there is small errors when placing stuff in Unity. 
+
 
 ## Polygons
 
@@ -24,6 +29,12 @@ Examples:
 * Torp_Rm.Torpedo_Rm.torpedoTube1DoorLever
 
 ### **If in doubt use camelCase, and abbreviate where possible!**
+
+## Other
+
+Sizing: There is an included standard human mannequin in attack_center_control_room_compartment.blend that is in both sitting and standing positions. They can be used for sizing things. In the near future I'll export it as a seperate mesh that can be appended to any scene. For the time being just group the mannequin in that .blend (Ctrl+G) and then save it; Then in your .blend just append that group, easiest way to move meshes between files. 
+
+Text file: Each .blend should have a text file with a general description of important things and anything you think other people should know about or things that need fixing, this saves us from having 500 notes and issues on github, only major issues should be on github. 
 
 I will be updating the .blends as time permits to follow these rules
 Last updated Feb 13th, 2015. 
