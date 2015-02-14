@@ -1,6 +1,6 @@
 # Blender Formatting
 
-**IMPORTANT: EVERY .BLEND MUST HAVE FILE -> EXTERNAL DATA -> AUTOMATICALLY PACK INTO .BLEND CHECKED OFF SO THAT EACH FILE HAS ALL THE TEXTURES, TEXT FILES ETC THAT WAY NO FILES ARE LOST** this makes for larger .blends but much less headaches down the road. 
+**IMPORTANT: EVERY .BLEND MUST HAVE FILE -> EXTERNAL DATA -> AUTOMATICALLY PACK INTO .BLEND CHECKED SO THAT EACH FILE HAS ALL THE TEXTURES, TEXT FILES ETC THAT WAY NO FILES ARE LOST** this makes for larger .blends but much less headaches down the road. 
 
 First note, when I make an object (single mesh) in a Blender scene I try to add as many objects associated with it as possible but I make them SEPERATE meshes within the object so that can select a single vert from the seperate mesh and then press ctrl+L for linked to get just that part. This keeps your scene from having 500 seperate meshes, instead you have 50 meshes with 10 objects each. For example my periscope is made up of at least 8 cylinders, 5 cubes and a few other shapes but they are all seperate while still touching eachother and when you exit edit mode back into object mode, those 10+ objects are 1 object in the scene. Just my style/tip for organization. 
 
