@@ -1,4 +1,4 @@
-The speed of sound in salt water can be calculated by this equation thus we can determine sound speed through water based on our depth, the temperature (important for thermalclines) and different salt amounts (not as important).
+The speed of sound in salt water in feet per second can be calculated by this equation thus we can determine sound speed through water based on our depth, the temperature (important for thermalclines) and different salt amounts (not as important).
 
 4388 + (11.25 × temperature (in °F)) + (0.0182 × depth (in feet)) + salinity (in parts-per-thousand ).
 
