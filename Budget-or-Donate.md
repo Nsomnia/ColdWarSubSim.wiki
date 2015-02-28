@@ -10,14 +10,15 @@ Donations can be made to sderek02@gmail.com papal, all donations will go directl
 
 ## Current Budget (Feb 2015)
 
-Additions: _$200 - Nsomnnia personal donation for paying for some initial work_
+Additions: _$200 - Nsomnnia personal donation for paying for some initial work_ _$50 - Nsomnia personal donation_
 Donations: $0
 Business Investments: $0
 Sponsorships: $0
+Unreal Grant: $0
 
 Subtractions: $0
-Estimated Subtractions: $100 for character work
+Estimated Subtractions: $0
 
-**Net Total: 200**
-**Estimated End of Month Net Total: 100**
+**Net Total: $200**
+**Estimated End of Month Net Total: $250**
 
