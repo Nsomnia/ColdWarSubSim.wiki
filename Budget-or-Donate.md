@@ -4,6 +4,8 @@ Unfortunatly even for an open-source game a budget has to be made cause no one o
 
 For paying team-members if agreed upon per-hour or per asset, for buying assets, or for paying freelancers when no team-members join or no team-member is able to do a task for lack of ability.
 
+We will be applying for a grant from Epic Games as part of their BRAND new Unreal Indie Developers grant from a 5,000,000 USD pool once a working prototype is out. 
+
 I'm putting around 200$ a month of my YouTube channels revenue into the budget starting at the end of February.
 
 Donations can be made to sderek02@gmail.com papal, all donations will go directly to hiring people and not team-member "salary's" or "cheating" by buying something that could easily be made from scratch.
