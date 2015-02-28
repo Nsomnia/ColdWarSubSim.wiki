@@ -1,4 +1,4 @@
-###This page will be added to as the meshes get more complex so that there is continuity and parts can be switched in an out of different compartments. This will allow us to kitbash lots.
+###This page will be added to as the meshes get more complex so that there is continuity and parts can be switched in an out of different compartments. This will allow us to kitbash lots. For more details see "Mesh Model Formatting (Naming rules, finding hidden N gons & More)" on the wiki.
 
 # General Formatting
 - AFT means after (rear) and FWD means forward (front). **Port is +X and starboard is -X** (in the compartments anyway). **AFT is +Y and FWD is -Y.** _This may change_ as they should be rotated so forward is positive and after is negative but will probly be changed at a late stage by simply rotating an entire .blend files meshes. 
